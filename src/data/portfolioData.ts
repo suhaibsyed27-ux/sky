@@ -152,7 +152,6 @@ export const SERVICE_TIERS: ServiceTier[] = [
     bullets: [
       'Specification matching & sample verification',
       '72-hour sourced procurement readiness',
-      'Custom sourcing minimum: PKR 10,000',
     ],
     audience: 'Bespoke Requisitions · Technical Supply',
   },
@@ -410,14 +409,9 @@ export interface CommercialTerm {
 export const COMMERCIAL_TERMS: CommercialTerm[] = [
   {
     term: 'Quotation Validity',
-    highlight: '72 hours from date of issue',
     details: 'Prices are subject to supplier variation after this window. We will notify clients before any change is applied.',
   },
-  {
-    term: 'Minimum Order Value',
-    highlight: 'PKR 2,000 Standard · PKR 10,000 Custom',
-    details: 'No minimum for managed account clients. Standard order minimum: PKR 2,000. Custom sourcing minimum: PKR 10,000.',
-  },
+
   {
     term: 'Payment Terms',
     highlight: '100% / 50-50 / 30-Day Net',
@@ -438,15 +432,15 @@ export const COMMERCIAL_TERMS: CommercialTerm[] = [
   },
   {
     term: 'Delivery Charges',
-    highlight: 'Free above PKR 10,000 (RWP/ISB)',
+   
     details:
-      'Free delivery on orders above PKR 10,000 (Rawalpindi / Islamabad). Standard delivery charges depend on weight and location. Outstation quoted per order.',
+      ' Standard delivery charges depend on weight and location. Outstation quoted per order.',
   },
   {
     term: 'Returns & Replacements',
-    highlight: 'Replaced within 48 hours at no charge',
+    highlight: 'Defecive Item Replacement at no charge',
     details:
-      'Defective or incorrect items replaced at no charge within 48 hours of delivery upon documented claim.',
+      'Defective or incorrect items replaced at no charge upon documented claim.',
   },
   {
     term: 'Tax & Invoicing',
