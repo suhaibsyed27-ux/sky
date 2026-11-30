@@ -1,6 +1,6 @@
 export const WHATSAPP_NUMBER_RAW = '923285525353';
 export const WHATSAPP_NUMBER_DISPLAY = '+92 328 5525353';
-export const CONTACT_EMAIL = 'skyline.equipage"gmail.com';
+export const CONTACT_EMAIL = 'skyline.equipage@gmail.com';
 export const CONTACT_LOCATION = 'Rawalpindi, Punjab, Pakistan';
 export const OPERATING_HOURS = 'Monday – Saturday · 09:00 – 18:00 PKT';
 
